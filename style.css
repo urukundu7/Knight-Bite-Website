@@ -114,5 +114,51 @@ button{
     margin-top: 3rem;
 }
 
+.footer-home{
+    height: 100vh;
+    align-content: center;
+    line-height: 2rem;
+    h1{
+        text-align: center;
+        font-size: 3rem;
+        padding-top: 2rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .main-footer{
+        display: grid;
+        grid-template-columns: 1fr 1fr 2fr;
+        gap: 3rem;
+        padding: 2rem 1rem;
+    }
+
+    .social-media-icons ul{
+        display: flex; 
+        list-style-type: none;
+        gap: 2rem;
+    }
+
+    h3{
+        margin-bottom: 2rem;
+    }
+
+    .send-mail{
+        position: relative;
+        width: 60%;
+        padding: 1rem;
+    }
+    .send-mail input{
+         padding: 1rem 2rem;
+         width: 100%;
+         border-radius: 30px;
+         border: 1px solid gray;
+    }
+    .send-mail img{
+        height: 3.5rem;
+        position: absolute;
+        right: 0;
+    }
+}
+
 
 
